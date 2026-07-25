@@ -131,9 +131,9 @@ const difficultQuestionContent = [
   // Mathématiques
   {
     id: 'ma-01', category: 'mathematiques',
-    prompt: 'Quelle est la dérivée de f(x) = ln(x) / x sur ]0, +∞[ ?',
-    choices: ['1 / x²', '(1 − ln(x)) / x²', '(1 + ln(x)) / x²', 'ln(x) / x²'], correctIndex: 1,
-    explanation: 'Par la règle du quotient : f′(x) = (1 − ln(x)) / x².',
+    prompt: 'Un prix augmente de 20 %, puis diminue de 20 %. Quelle est son évolution globale ?',
+    choices: ['−4 %', '0 %', '+4 %', '−8 %'], correctIndex: 0,
+    explanation: 'Pour un prix initial de 100, la hausse donne 120, puis la baisse donne 96 : le bilan est donc une diminution de 4 %.',
   },
   {
     id: 'ma-02', category: 'mathematiques',
@@ -149,15 +149,15 @@ const difficultQuestionContent = [
   },
   {
     id: 'ma-04', category: 'mathematiques',
-    prompt: 'Quel est le déterminant de la matrice [[2, 3], [5, 7]] ?',
-    choices: ['−1', '1', '14', '29'], correctIndex: 0,
-    explanation: 'Le déterminant vaut 2 × 7 − 3 × 5 = 14 − 15 = −1.',
+    prompt: 'Un rectangle a un périmètre de 34 cm. Sa longueur dépasse sa largeur de 3 cm. Quelle est son aire ?',
+    choices: ['60 cm²', '70 cm²', '77 cm²', '84 cm²'], correctIndex: 1,
+    explanation: 'La longueur et la largeur totalisent 17 cm. Elles mesurent donc 10 cm et 7 cm, d’où une aire de 10 × 7 = 70 cm².',
   },
   {
     id: 'ma-05', category: 'mathematiques',
-    prompt: 'Quel est le module du nombre complexe z = 3 − 4i ?',
-    choices: ['1', '5', '7', '25'], correctIndex: 1,
-    explanation: '|z| = √(3² + (−4)²) = √25 = 5.',
+    prompt: 'Un triangle rectangle a des côtés perpendiculaires de 9 cm et 12 cm. Combien mesure son hypoténuse ?',
+    choices: ['13 cm', '15 cm', '18 cm', '21 cm'], correctIndex: 1,
+    explanation: 'D’après le théorème de Pythagore, l’hypoténuse vaut √(9² + 12²) = √225 = 15 cm.',
   },
   {
     id: 'ma-06', category: 'mathematiques',
@@ -179,15 +179,15 @@ const difficultQuestionContent = [
   },
   {
     id: 'ma-09', category: 'mathematiques',
-    prompt: 'Quel est le coefficient de x³ dans le développement de (1 + x)⁷ ?',
-    choices: ['21', '28', '35', '42'], correctIndex: 2,
-    explanation: 'Ce coefficient est le coefficient binomial C(7,3) = 35.',
+    prompt: 'Combien de codes de trois chiffres distincts peut-on former avec 1, 2, 3 et 4, sans répétition ?',
+    choices: ['12', '18', '24', '64'], correctIndex: 2,
+    explanation: 'Il y a 4 choix pour le premier chiffre, 3 pour le deuxième et 2 pour le troisième : 4 × 3 × 2 = 24 codes.',
   },
   {
     id: 'ma-10', category: 'mathematiques',
-    prompt: 'Quelle est la valeur de l’intégrale de 0 à 1 de 3x² dx ?',
-    choices: ['1/3', '1', '3/2', '3'], correctIndex: 1,
-    explanation: 'Une primitive de 3x² est x³ ; x³ évalué entre 0 et 1 vaut 1.',
+    prompt: 'Un réservoir est rempli aux 3/5. Après avoir ajouté 24 L, il est rempli aux 4/5. Quelle est sa capacité ?',
+    choices: ['96 L', '120 L', '144 L', '160 L'], correctIndex: 1,
+    explanation: 'Les 24 L ajoutés représentent 1/5 de la capacité du réservoir. Sa capacité vaut donc 24 × 5 = 120 L.',
   },
 
   // Physique
@@ -199,21 +199,21 @@ const difficultQuestionContent = [
   },
   {
     id: 'ph-02', category: 'physique',
-    prompt: 'Quelle est l’unité SI de la quantité de mouvement ?',
-    choices: ['kg·m·s⁻¹', 'kg·m²·s⁻²', 'kg·m·s⁻²', 'kg·m⁻¹·s⁻¹'], correctIndex: 0,
-    explanation: 'La quantité de mouvement p = mv s’exprime en kg·m·s⁻¹.',
+    prompt: 'Un cycliste roule à 18 km/h pendant 40 secondes. Quelle distance parcourt-il ?',
+    choices: ['72 m', '200 m', '400 m', '720 m'], correctIndex: 1,
+    explanation: '18 km/h correspondent à 5 m/s. En 40 secondes, le cycliste parcourt donc 5 × 40 = 200 m.',
   },
   {
     id: 'ph-03', category: 'physique',
-    prompt: 'Quelle relation donne l’énergie d’un photon de fréquence ν ?',
-    choices: ['E = mc²', 'E = hν', 'E = qU', 'E = ½mv²'], correctIndex: 1,
-    explanation: 'La relation de Planck associe au photon l’énergie E = hν.',
+    prompt: 'Un appareil électrique de 2 000 W fonctionne pendant 3 minutes. Quelle énergie consomme-t-il ?',
+    choices: ['6 kJ', '60 kJ', '360 kJ', '6 000 kJ'], correctIndex: 2,
+    explanation: 'Trois minutes valent 180 secondes. L’énergie consommée est E = P × t = 2 000 × 180 = 360 000 J, soit 360 kJ.',
   },
   {
     id: 'ph-04', category: 'physique',
-    prompt: 'Pour un gaz parfait en transformation isotherme quasi statique, quelle grandeur reste constante ?',
-    choices: ['P / V', 'P × V', 'P + V', 'P × V²'], correctIndex: 1,
-    explanation: 'À température et quantité de matière constantes, l’équation des gaz parfaits impose PV = constante.',
+    prompt: 'On bouche une seringue contenant de l’air, puis on pousse le piston. Si la température varie peu, que devient la pression de l’air ?',
+    choices: ['Elle diminue', 'Elle augmente', 'Elle reste constante', 'Elle devient nulle'], correctIndex: 1,
+    explanation: 'En poussant le piston, on réduit le volume occupé par l’air enfermé. À température presque constante, sa pression augmente.',
   },
   {
     id: 'ph-05', category: 'physique',
@@ -223,15 +223,15 @@ const difficultQuestionContent = [
   },
   {
     id: 'ph-06', category: 'physique',
-    prompt: 'Une lentille convergente a une distance focale de 0,25 m. Quelle est sa vergence ?',
-    choices: ['−4 m⁻¹', '+0,25 m⁻¹', '+4 m⁻¹', '+25 m⁻¹'], correctIndex: 2,
-    explanation: 'La vergence C = 1/f′ vaut 1/0,25 = +4 m⁻¹ pour une lentille convergente.',
+    prompt: 'On entend le tonnerre 9 secondes après avoir vu l’éclair. À 340 m/s, à quelle distance approximative se trouve l’orage ?',
+    choices: ['340 m', '1,5 km', '3,1 km', '9 km'], correctIndex: 2,
+    explanation: 'Le son parcourt 340 × 9 = 3 060 m, soit environ 3,1 km. Le temps de trajet de la lumière est négligeable ici.',
   },
   {
     id: 'ph-07', category: 'physique',
-    prompt: 'Une hausse de 20 dB du niveau sonore correspond à une intensité multipliée par combien ?',
-    choices: ['2', '10', '20', '100'], correctIndex: 3,
-    explanation: 'ΔL = 10 log₁₀(I₂/I₁) ; 20 dB donnent un rapport d’intensité de 10² = 100.',
+    prompt: 'Quel travail faut-il fournir pour soulever verticalement 200 kg sur 5 m, avec g ≈ 10 N/kg ?',
+    choices: ['1 000 J', '2 000 J', '10 000 J', '100 000 J'], correctIndex: 2,
+    explanation: 'Le travail contre le poids vaut W = m × g × h = 200 × 10 × 5 = 10 000 J.',
   },
   {
     id: 'ph-08', category: 'physique',
@@ -241,15 +241,15 @@ const difficultQuestionContent = [
   },
   {
     id: 'ph-09', category: 'physique',
-    prompt: 'Quelle expression décrit la force magnétique sur une charge q de vitesse v dans un champ B ?',
-    choices: ['q(v × B)', 'q(v · B)', 'qB / v', 'qv²B'], correctIndex: 0,
-    explanation: 'La composante magnétique de la force de Lorentz est le produit vectoriel q(v × B).',
+    prompt: 'Pourquoi un astronaute en orbite paraît-il en apesanteur alors que la gravité terrestre agit encore ?',
+    choices: ['La gravité disparaît', 'Il est en chute libre permanente', 'L’air le soutient', 'La Lune annule exactement la gravité'], correctIndex: 1,
+    explanation: 'L’astronaute et son vaisseau sont tous deux en chute libre permanente autour de la Terre, ce qui produit cette impression d’apesanteur.',
   },
   {
     id: 'ph-10', category: 'physique',
-    prompt: 'À la surface d’un astre de masse M et de rayon R, quelle est la vitesse de libération ?',
-    choices: ['√(GM/R)', 'GM/R²', '√(2GM/R)', '2GM/R'], correctIndex: 2,
-    explanation: 'L’égalité entre énergie cinétique et énergie potentielle gravitationnelle conduit à √(2GM/R).',
+    prompt: 'Une balle est lancée verticalement vers le haut. En négligeant l’air, comment évolue son accélération pendant la montée ?',
+    choices: ['Elle reste dirigée vers le bas', 'Elle est dirigée vers le haut', 'Elle devient nulle', 'Elle change de sens à mi-hauteur'], correctIndex: 0,
+    explanation: 'Près de la surface terrestre, l’accélération due à la gravité reste approximativement constante et dirigée vers le bas pendant toute la montée.',
   },
 
   // Suites logiques
